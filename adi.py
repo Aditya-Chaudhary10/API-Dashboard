@@ -5,7 +5,7 @@ import pandas as pd
 import plotly.express as px
 from datetime import datetime
 import json
-
+import matplotlib.pyplot as plt
 # ── Page config ────────────────────────────────────────────────────────────────
 st.set_page_config(
     page_title="Retell AI Dashboard",
